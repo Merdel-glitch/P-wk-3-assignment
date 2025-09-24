@@ -21,4 +21,3 @@ final_price = calculate_discount(original_price, discount_percent)
 
 print (f"The final price after a {discount_percent}% discount is ${final_price:.2f}" )
 
-
